@@ -1,0 +1,3 @@
+APK BUILD STATUS: NOT BUILT
+
+This execution environment has JDK 21 but no Android SDK, Android platform android.jar, Gradle installation, or Android Gradle Plugin cache. Therefore an installable APK cannot honestly be claimed or produced here. The delivered artifact is the Android Studio source project. Build it on a machine with Android SDK Platform 35 and Gradle/AGP 8.7.3 as described in README.md.
